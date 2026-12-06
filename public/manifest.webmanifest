@@ -1,0 +1,17 @@
+{
+  "name": "Paws & Play Pet Spa",
+  "short_name": "Paws & Play",
+  "description": "Happy pets, clean paws, wagging tails!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8f0",
+  "theme_color": "#4cc9f0",
+  "icons": [
+    {
+      "src": "/paw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
